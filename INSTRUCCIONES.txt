@@ -1,0 +1,38 @@
+PREPARACIÓN Y ENTRENAMIENTO DEL MODELO POST-SISMO V2
+
+1. Copia estos dos scripts a:
+   C:\Proyectos\YOLO_PostSismo
+
+2. Mantén la carpeta descargada exactamente en:
+   D:\Fotografias_Nuevas_YOLO_V2
+
+   Debe contener:
+   - images (280 imágenes)
+   - labels (280 archivos TXT)
+
+3. Abre VS Code en C:\Proyectos\YOLO_PostSismo.
+
+4. Activa el entorno virtual:
+   .\.venv\Scripts\Activate.ps1
+
+5. Genera el dataset V2:
+   python 01_crear_dataset_v2.py
+
+6. Comprueba que aparezca:
+   C:\Proyectos\YOLO_PostSismo\dataset_post_sismo_v2
+
+7. Entrena y compara los modelos:
+   python 02_entrenar_y_comparar_v2.py
+
+8. No ejecutes simultáneamente otro proceso que use la GPU.
+
+9. Los resultados aparecerán en:
+   C:\Proyectos\YOLO_PostSismo\resultados_post_sismo
+
+Archivos principales:
+- yolo26n_post_sismo_v2\weights\best.pt
+- evaluacion_v1_test_comun
+- evaluacion_v2_test_comun
+- comparacion_v1_v2.json
+
+El dataset V1 original no se elimina ni se modifica.
